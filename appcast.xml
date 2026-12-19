@@ -4,12 +4,12 @@
         <title>Pinboard</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sat, 19 Dec 2026 09:46:56 +0100</pubDate>
+            <pubDate>Sat, 19 Dec 2026 09:58:36 +0100</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jeangthub/Pinboard-releases/releases/download/v1.0.0/Pinboard-1.0.0.zip" length="2544905" type="application/octet-stream" sparkle:edSignature="53fdSBl5KqatwDBGNVAkJB7LCtuoXmFVrP54KBR/pJgRaDTuTVMmLHfoGZcjqtelqH2knRteiGWr2JuSfkcXDQ=="/>
+            <enclosure url="https://github.com/jeangthub/Pinboard-releases/releases/download/v1.0.0/Pinboard-1.0.0.dmg" length="2381886" type="application/octet-stream" sparkle:edSignature="8fmgjLKKx8S9o1Tg9fK38FGqiEvrnXrtABBl4/mj2Wl1FjtpFWA1LASsgdm5nkp3zZtEbsYyX5aBZfMoZ5ISAg=="/>
         </item>
     </channel>
 </rss>
